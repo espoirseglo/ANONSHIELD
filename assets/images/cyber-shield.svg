@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 560" fill="none">
+  <defs>
+    <linearGradient id="background" x1="52" y1="28" x2="654" y2="530" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FCFB"/>
+      <stop offset="1" stop-color="#DCEFE9"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="253" y1="144" x2="445" y2="404" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10B981"/>
+      <stop offset="1" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="287" y1="186" x2="410" y2="374" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity=".96"/>
+      <stop offset="1" stop-color="#E9F8F3" stop-opacity=".94"/>
+    </linearGradient>
+    <filter id="shadow" x="204" y="106" width="292" height="374" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+  </defs>
+  <rect width="700" height="560" rx="28" fill="url(#background)"/>
+  <circle cx="350" cy="276" r="205" fill="#fff" fill-opacity=".4"/>
+  <circle cx="350" cy="276" r="174" stroke="#A7D9C9" stroke-opacity=".7" stroke-width="1.5" stroke-dasharray="3 9"/>
+  <circle cx="350" cy="276" r="137" stroke="#C4E4D9" stroke-width="1.5"/>
+  <path d="M142 276h91m234 0h91M350 71v47m0 318v53M204 130l37 37m218 218 37 37m0-292-37 37m-218 218-37 37" stroke="#78BDA5" stroke-opacity=".7" stroke-width="2"/>
+  <circle cx="142" cy="276" r="6" fill="#047857"/>
+  <circle cx="558" cy="276" r="6" fill="#047857"/>
+  <circle cx="350" cy="71" r="6" fill="#10B981"/>
+  <circle cx="350" cy="489" r="6" fill="#10B981"/>
+  <circle cx="204" cy="130" r="5" fill="#10B981"/>
+  <circle cx="496" cy="130" r="5" fill="#10B981"/>
+  <circle cx="204" cy="422" r="5" fill="#10B981"/>
+  <circle cx="496" cy="422" r="5" fill="#10B981"/>
+  <path d="M350 121 457 163v87c0 77-45 133-107 173-62-40-107-96-107-173v-87l107-42Z" fill="#047857" fill-opacity=".17" filter="url(#shadow)"/>
+  <path d="M350 124 454 165v85c0 75-43 129-104 168-61-39-104-93-104-168v-85l104-41Z" fill="url(#shield)" stroke="#fff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M350 160 423 189v61c0 56-29 98-73 129-44-31-73-73-73-129v-61l73-29Z" fill="url(#glass)"/>
+  <rect x="316" y="250" width="68" height="57" rx="12" fill="#047857"/>
+  <path d="M328 250v-15a22 22 0 0 1 44 0v15" stroke="#047857" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="350" cy="276" r="6" fill="#fff"/>
+  <path d="M350 282v10" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+</svg>
